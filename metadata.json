@@ -1,0 +1,6 @@
+{
+  "name": "Haroon Market — Private Tenant Rent Portal",
+  "description": "Private tenant rent status, payment submission, live approval tracking, and official PDF receipt portal for Haroon Market (Landlord: Rahim Ahmad).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
